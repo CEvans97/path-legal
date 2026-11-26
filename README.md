@@ -9,6 +9,7 @@ stays private in `CEvans97/Path`.
 | Page | URL |
 |---|---|
 | Privacy Policy | <https://cevans97.github.io/path-legal/privacy.html> |
+| Support | <https://cevans97.github.io/path-legal/support.html> |
 
 The privacy policy's prose source of truth is `docs/privacy-policy.md` in the app
 repository. Edit it there first, then mirror the change here — App Store Connect
